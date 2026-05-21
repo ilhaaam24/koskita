@@ -1,0 +1,115 @@
+﻿<USER_REQUEST>
+ðŸ“‹ Product Requirements Document (PRD)
+Website Profil & Sistem Manajemen Kos
+1. Executive Summary
+Nama Produk: KosKita Management System
+Platform: Web Application (Desktop & Mobile Responsive)
+Tech Stack: Next.js 14 (App Router), Supabase (PostgreSQL + Auth + Storage + Realtime)
+Target Pengguna:
+
+Publik: Calon penyewa yang mencari kamar kos
+Admin/Manajer: Pemilik atau pengelola kos
+2. Problem Statement
+Pengelola kos saat ini menghadapi tantangan:
+
+Informasi kamar tersebar di WhatsApp/brosur fisik, tidak terstruktur
+Pencatatan keuangan manual (buku/Excel) rawan human error
+Tidak ada notifikasi otomatis tagihan â†’ sering telat bayar
+Calon penyewa tidak bisa cek ketersediaan kamar secara mandiri
+Data penghuni (KTP, kontrak) tidak terdigitalisasi dengan baik
+3. Goals & Success Metrics
+Goal	KPI	Target
+Digitalisasi profil kos	Kamar tampil online	100% kamar terdaftar
+Efisiensi manajemen	Waktu input tagihan	< 2 menit/penghuni
+Reduksi tunggakan	% pembayaran tepat waktu	Naik 30% dalam 3 bulan
+Lead generation	Inquiry via website	10+ per bulan
+Kepuasan penghuni	Response time komplain	< 24 jam
+4. User Personas
+Persona 1: Calon Penyewa (Budi, 20 tahun)
+Mahasiswa baru, mencari kos dekat kampus
+Ingin tahu fasilitas, harga, dan ketersediaan tanpa chat manual
+Butuh informasi visual (foto kamar)
+Persona 2: Admin Kos (Pak Hendra, 45 tahun)
+Pemilik 20 unit kamar kos
+Tidak terlalu tech-savvy, butuh UI yang simpel
+Mau kelola tagihan, data penghuni, dan laporan dari satu tempat
+Persona 3: Penghuni Aktif (Sari, 22 tahun)
+Ingin bayar kos online tanpa transfer manual
+Mau lapor kerusakan fasilitas dengan mudah
+5. Scope
+5.1 In Scope (MVP - Sprint 1-4)
+Landing page publik (Home, Kamar, About, Kontak, Detail Kamar)
+Auth admin (login/logout)
+Dashboard admin: CRUD kamar, manajemen penghuni, tagihan manual
+Upload foto kamar ke Supabase Storage
+Sistem promo kamar
+5.2 In Scope (Advanced - Sprint 5-8)
+Notifikasi WhatsApp/Email otomatis
+Payment Gateway (Midtrans)
+Analitik & laporan keua
+<truncated 45214 bytes>
+QRIS
+[ ] Webhook handler:
+    - Verifikasi signature Midtrans
+    - Update status invoice â†’ 'paid'
+    - Log transaksi
+[ ] Email konfirmasi otomatis setelah bayar
+[ ] Riwayat transaksi di admin
+[ ] PAY-01, PAY-02, PAY-03, PAY-04
+ðŸ“Š Sprint 7 â€” Analitik & Laporan
+Durasi: 2 Minggu
+
+Tasks
+text
+
+[ ] Install Recharts
+[ ] Grafik pendapatan vs pengeluaran:
+    - Bar chart perbandingan 6 bulan
+    - Data dari invoices (paid) & expenses
+[ ] Chart tingkat okupansi:
+    - Line chart % kamar terisi per bulan
+    - Kalkulasi: (kamar occupied / total kamar) * 100
+[ ] Tabel laporan tunggakan:
+    - Nama, kamar, jumlah, hari terlambat
+    - Sort by hari terlambat (descending)
+    - Total nilai tunggakan
+[ ] Filter periode untuk semua laporan
+[ ] Export ke Excel (SheetJS/xlsx library)
+[ ] Export laporan tagihan ke PDF (jsPDF/react-pdf)
+[ ] RPT-01, RPT-02, RPT-03, RPT-04, FIN-07, FIN-08
+ðŸŽ« Sprint 8 â€” Pengaduan + Booking
+Durasi: 2 Minggu
+
+Tasks
+Sistem Pengaduan
+text
+
+[ ] Setup autentikasi penghuni (Supabase Auth / magic link via HP)
+[ ] Portal penghuni /penghuni/login & /penghuni/dashboard
+[ ] Form lapor kerusakan (kategori, judul, deskripsi, foto)
+[ ] Notifikasi ke admin (email/WhatsApp) saat tiket baru
+[ ] Admin manage tiket di /admin/pengaduan:
+    - List semua tiket
+    - Update status + catatan admin
+    - Filter by status
+[ ] Notifikasi ke penghuni saat status berubah
+[ ] Rating kepuasan setelah solved
+[ ] TKT-01 sampai TKT-05
+Sistem Booking Online
+text
+
+[ ] Form booking di halaman publik (/kamar/[id]/booking)
+[ ] Admin review & konfirmasi/tolak booking
+[ ] Pembayaran DP via Midtrans
+[ ] Auto-hold kamar 24 jam
+[ ] Notifikasi status ke calon penghuni
+[ ] BOK-01, BOK-02, BOK-03
+ðŸ“… Timeline Ringkasan
+text
+
+BULAN 1:
+â”œâ”€â”€ Week 1    â†’ Sprint 0 (Setup)
+â”œâ”€â”€ Week 2-3  â†’ Sprint 1 (Publik Core + 
+<truncated 2490 bytes>
+
+NOTE: The output was truncated because it was too long. Use a more targeted query or a smaller range to get the information you need.
